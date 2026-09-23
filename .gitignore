@@ -4,3 +4,6 @@ astro-theme-cactus/
 
 # Images in full resolution
 docs/assets/full_resolution
+
+# Archive directory
+archive/*
