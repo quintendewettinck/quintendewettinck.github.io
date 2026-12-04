@@ -4,22 +4,25 @@
 
 <div class="publication-card">
     <div class="publication-image">
-        <!-- <img src="assets/wp2_vis_theta_ci.png" alt="Debiased Machine Learning"> -->
-        <img src="assets/wp2_dag_full.png" alt="Debiased Machine Learning">
+        <a href="https://arxiv.org/pdf/2612.05850" target="_blank" rel="noopener" data-goatcounter-click="publication-pdml-arxiv">
+            <img src="assets/wp2_dag_full.png" alt="Product-Level Debiased Machine Learning">
+        </a>
     </div>
     <div class="publication-content">
         <h3 class="publication-title">
-            <a>
-                Estimating Product-Level Indicators from Trade Data Using Debiased Machine Learning
+            <a href="https://arxiv.org/pdf/2612.05850" class="publication-link" target="_blank" rel="noopener" data-goatcounter-click="publication-pdml-arxiv">
+                From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data
             </a>
         </h3>
-        <div class="publication-venue">Work in Progress</div>
+        <div class="publication-venue">Preprint</div>
         <div class="publication-authors">Quinten De Wettinck</div>
         <div class="publication-year">2026</div>
         <div class="publication-tags">
             <span class="tag tag-safety">Debiased Machine Learning</span>
             <span class="tag tag-safety">Product Sustainability</span>
             <span class="tag tag-safety">Trade</span>
+            <a href="https://arxiv.org/pdf/2612.05850" class="tag tag-arxiv" target="_blank" rel="noopener" data-goatcounter-click="publication-pdml-arxiv">ARXIV</a>
+            <!-- <a href="https://github.com/quintendewettinck/pdml" class="tag tag-github" target="_blank" rel="noopener" data-goatcounter-click="publication-pdml-github">GITHUB</a> -->
         </div>
     </div>
 </div>
@@ -28,14 +31,14 @@
 
 <div class="publication-card">
     <div class="publication-image">
-        <a href="https://arxiv.org/abs/2509.17919" target="_blank" rel="noopener" data-goatcounter-click="publication-economic-complexity-alignment-arxiv">
+        <a href="https://arxiv.org/pdf/2509.17919" target="_blank" rel="noopener" data-goatcounter-click="publication-economic-complexity-alignment-arxiv">
             <!-- <img src="assets/wp1_opp_plot.png" alt="Economic Complexity Alignment"> -->
             <img src="assets/wp1_pred_entry_cp_heatmap.webp" alt="Economic Complexity Alignment">
         </a>
     </div>
     <div class="publication-content">
         <h3 class="publication-title">
-            <a href="https://arxiv.org/abs/2509.17919" class="publication-link" target="_blank" rel="noopener" data-goatcounter-click="publication-economic-complexity-alignment-arxiv">
+            <a href="https://arxiv.org/pdf/2509.17919" class="publication-link" target="_blank" rel="noopener" data-goatcounter-click="publication-economic-complexity-alignment-arxiv">
                 Economic Complexity Alignment and Sustainable Development
             </a>
         </h3>
@@ -51,7 +54,7 @@
             <span class="tag tag-safety">Economic Complexity</span>
             <span class="tag tag-safety">Sustainability Alignment</span>
             <span class="tag tag-safety">Export Diversification</span>
-            <a href="https://arxiv.org/abs/2509.17919" class="tag tag-arxiv" target="_blank" rel="noopener" data-goatcounter-click="publication-economic-complexity-alignment-arxiv">ARXIV</a>
+            <a href="https://arxiv.org/pdf/2509.17919" class="tag tag-arxiv" target="_blank" rel="noopener" data-goatcounter-click="publication-economic-complexity-alignment-arxiv">ARXIV</a>
             <a href="https://github.com/quintendewettinck/complexity-alignment" class="tag tag-github" target="_blank" rel="noopener" data-goatcounter-click="publication-economic-complexity-alignment-github">GITHUB</a>
         </div>
     </div>
