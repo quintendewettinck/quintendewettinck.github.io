@@ -11,6 +11,15 @@ html {
 
 /* CSS Custom Properties for theming */
 :root {
+    /* Fonts: keep one of the two option blocks below active */
+    --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+    /* New: Inter for text, JetBrains Mono for code */
+    --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-code: var(--font-mono);
+    /* Original: JetBrains Mono for text, browser default monospace for code */
+    /* --font-sans: var(--font-mono); */
+    /* --font-code: monospace; */
+
     /* Light theme colors (inspired by astro-theme-cactus) */
     --color-global-bg: oklch(98.48% 0 0);
     --color-global-text: oklch(26.99% 0.0096 235.05);
@@ -38,7 +47,7 @@ html {
 
 /* Base typography */
 body {
-    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-family: var(--font-sans);
     /* Decrease font size  */
     /* font-size: 0.9375rem; */ 
     line-height: 1.6;
@@ -94,7 +103,8 @@ body {
 .text-2xl { font-size: 1.5rem; }
 .font-normal { font-weight: 400; }
 .font-bold { font-weight: 700; }
-.font-mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
+.font-mono { font-family: var(--font-mono); }
+code, pre, kbd, samp { font-family: var(--font-code); }
 .antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 .scroll-smooth { scroll-behavior: smooth; }
 .relative { position: relative; }
@@ -967,6 +977,7 @@ html {
 }
 
 .publication-year {
+    font-family: var(--font-mono);
     font-size: 0.875rem;
     color: var(--color-global-text);
     opacity: 0.6;
@@ -1228,6 +1239,7 @@ html {
 }
 
 .timeline-dates {
+    font-family: var(--font-mono);
     margin-left: auto;
     font-size: 0.8125rem;
     letter-spacing: 0.02em;
