@@ -1219,11 +1219,17 @@ html {
     box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-accent) 20%, transparent);
 }
 
+/* Not flex: the floated date stays on the title line if it fits,
+   otherwise the browser pushes it down next to the location line */
 .timeline-header {
-    display: flex;
-    align-items: baseline;
-    gap: 0.5rem;
-    flex-wrap: wrap;
+    display: block;
+}
+
+/* inline-block so org and role wrap as whole units */
+.timeline-org,
+.timeline-role {
+    display: inline-block;
+    margin-right: 0.5rem;
 }
 
 .timeline-org {
@@ -1239,8 +1245,10 @@ html {
 }
 
 .timeline-dates {
+    float: right;
+    /* match the title's line box so the float lines up with the text */
+    line-height: 1.6rem;
     font-family: var(--font-mono);
-    margin-left: auto;
     font-size: 0.8125rem;
     letter-spacing: 0.02em;
     color: color-mix(in srgb, var(--color-accent-2) 65%, transparent);
@@ -1263,8 +1271,6 @@ html {
         --line-x: 0.9rem;
     }
     .timeline-dates {
-        width: 100%;
-        margin-left: 0;
         opacity: 0.8;
     }
 }
