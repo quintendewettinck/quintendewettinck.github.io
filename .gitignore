@@ -1,5 +1,6 @@
 astro-theme-cactus/
 
+# MacOS
 .DS_Store
 
 # Images in full resolution
@@ -7,3 +8,6 @@ docs/assets/full_resolution
 
 # Archive directory
 archive/*
+
+# Development
+TODO.md
