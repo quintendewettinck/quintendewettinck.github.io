@@ -11,3 +11,6 @@ archive/*
 
 # Development
 TODO.md
+
+# Build output
+_site/

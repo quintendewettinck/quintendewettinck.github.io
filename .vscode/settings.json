@@ -1,4 +1,4 @@
 {
-  // Serve the site from docs/ so Live Server opens docs/index.html by default
-  "liveServer.settings.root": "/docs"
+  // Serve the built site (run build.py first) so Live Server opens _site/index.html by default
+  "liveServer.settings.root": "/_site"
 }
