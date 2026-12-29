@@ -237,7 +237,8 @@ class NavigationHighlight {
 
     updateActiveSection() {
         const header = document.getElementById('main-header');
-        const threshold = (header ? header.getBoundingClientRect().height : 0) + 24;
+        // The margin must exceed the gap left by scroll-margin-top (styles.css) on direct links.
+        const threshold = (header ? header.getBoundingClientRect().height : 0) + 40;
         let activeSection = this.sections[0];
 
         this.sections.forEach(section => {
