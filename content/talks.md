@@ -104,7 +104,7 @@
   <div class="timeline-item">
     <span class="timeline-dot"></span>
     <div class="timeline-header">
-      <span class="timeline-org">Summer School on Economic Fitness and Complexity 2023</span>
+      <span class="timeline-org">Spring School on Economic Fitness and Complexity 2023</span>
       <span class="timeline-role">Enrico Fermi Research Institute</span>
       <span class="timeline-dates">04-10 Jun 2023</span>
     </div>
