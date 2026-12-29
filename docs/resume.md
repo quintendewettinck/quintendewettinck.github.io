@@ -27,17 +27,6 @@
       </div>
   </div>
 
-  <!-- <div class="timeline-item">
-    <span class="timeline-dot"></span>
-    <div class="timeline-header">
-      <span class="timeline-org">Cohere</span>
-      <span class="timeline-role">Intern of Technical Staff</span>
-      <span class="timeline-dates">Mar 2026 – <strong class="text-accent">Upcoming</strong></span>
-    </div>
-    <div class="timeline-meta">London, UK • Pretraining Team</div>
-    <div class="timeline-desc">Exploring more efficient Influence Functions for AI Security applications.</div>
-  </div> -->
-
   <div class="timeline-item">
     <span class="timeline-dot"></span>
     <div class="timeline-header">
@@ -76,4 +65,4 @@
 </div>
 
 <!-- <br>
-Full cv: [coming soon] -->
+Full cv: [available upon request] -->

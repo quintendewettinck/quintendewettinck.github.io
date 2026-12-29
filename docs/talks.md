@@ -67,7 +67,6 @@
     <div class="timeline-meta">Leuven, Belgium</div>
     <div class="timeline-desc">Identifying Sustainable Diversification Strategies using Economic Complexity Theory</div>
   </div>
-  <!-- TODO: add link to video (hosted on youtube?) -->
 
   <div class="timeline-item">
     <span class="timeline-dot"></span>
